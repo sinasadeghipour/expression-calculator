@@ -22,7 +22,7 @@ The implementation is structured around modular classes rather than a single mon
 - **Core Data Structures:** Custom `Stack` and `Queue` implementations, along with stack-based parenthesis validation and operator-precedence evaluation.
 - **Parsing & Evaluation:** `NumberParser`, `ConstantReplacer`, `OperatorPrecedence`, `OperatorApplicator`, `ExpressionCalculator`, and `ExpressionEvaluator`.
 - **Validation & Graph Analysis:** `ParenthesisValidator`, `InputValidator`, `DependencyChecker` (DFS cycle detection), and `MainProcessor`.
-- **Documentation:** Includes a **UML class diagram** and **Big-O time complexity analysis** in the repository.
+- **Documentation:** Includes a **UML class diagram** in the repository.
 
 ## Usage
 
