@@ -47,4 +47,4 @@ Plaintext
 
 11
 A=5
-B
+B=16
