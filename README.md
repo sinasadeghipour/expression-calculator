@@ -35,7 +35,6 @@ Enter the number of lines N, followed by N expressions or variable assignments.
 Example
 
 Input:
-Plaintext
 
 3
 2 + 3 * (4 - 1)
@@ -43,7 +42,6 @@ a = 5
 b = a * 2 + 3!
 
 Output:
-Plaintext
 
 11
 A=5
